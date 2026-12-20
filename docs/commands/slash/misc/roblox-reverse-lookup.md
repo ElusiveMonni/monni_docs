@@ -1,5 +1,6 @@
 ---
-title: Roblox reverse_lookup
+title: "/reverse_lookup command"
+sidebar_label: Roblox reverse_lookup
 description: "Find which members of your server verified with a Roblox account, by its username or ID, using /reverse_lookup."
 ---
 # Roblox reverse_lookup

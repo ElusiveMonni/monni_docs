@@ -1,5 +1,6 @@
 ---
-title: tic_tac_toe
+title: Tic-tac-toe command
+sidebar_label: Tic-Tac-Toe
 description: "Play tic-tac-toe in Discord against Monni or another member by mentioning Monni. Monni never loses, so good luck."
 ---
 # Tic-Tac-Toe command

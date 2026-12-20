@@ -17,6 +17,9 @@ You can manage the existing linked channels. You are limited to **20** linked ch
 Read more at [linked channels page](/general-settings/linked-channels).
 :::
 
+## Errors
+Monni's own problems, like missing permissions or failed automations, are posted by the [Logging module](/modules/logging#monni-problems) in the **Monni problems** category.
+
 ## Related Topics
 ```mdx-code-block
 import DocCardList from '@theme/DocCardList';

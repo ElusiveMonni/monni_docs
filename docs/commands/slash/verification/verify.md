@@ -1,5 +1,6 @@
 ---
-title: Verify
+title: "/verify command"
+sidebar_label: Verify
 description: "Get a link to verify your Roblox or Minecraft account and receive the server's verified roles with /verify."
 ---
 # Verify Command

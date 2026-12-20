@@ -1,5 +1,6 @@
 ---
-title: Invite Info
+title: "/invite info command"
+sidebar_label: Invite Info
 description: "See information about your server's invites, like how many times each one has been used, with the /invite info command."
 slug: /commands/slash/invite/invite-info
 ---

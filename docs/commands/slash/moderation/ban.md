@@ -1,5 +1,6 @@
 ---
-title: Ban
+title: "/mod ban command"
+sidebar_label: Ban
 description: "Ban a member with /mod ban, for a set time or until you unban them. You can ban people who aren't in your server by their ID."
 ---
 # Mod | Ban Command
@@ -30,6 +31,6 @@ Default reasons, durations and other settings for this command can be changed in
 ---
 ## REQUIRE 2FA
 
-If activated, your Moderators will need to use Two Factor Authentication every 2 hours to use the command.
+If turned on, moderators need to confirm with [Monni 2FA](/modules/moderation#setting-up-2fa) every 2 hours to use the command.
 
 Not recommended for smaller servers. But very helpful for large servers that are vulnerable to Moderator accounts being hacked.

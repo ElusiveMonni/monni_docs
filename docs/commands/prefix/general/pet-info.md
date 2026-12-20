@@ -1,5 +1,6 @@
 ---
-title: pet_info
+title: Pet info command
+sidebar_label: Pet Info
 description: "See how many times you have petted Monni, and how you compare with everyone else."
 ---
 # Pet Info command

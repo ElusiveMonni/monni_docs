@@ -18,6 +18,7 @@ import apiSidebar from './docs/developer/api/sidebar.ts';
 const sidebars = {
   // By default, Docusaurus generates a sidebar from the docs folder structure
   docs: ["introduction",
+    "premium",
 
     {
       type: 'category',
@@ -428,6 +429,7 @@ const sidebars = {
       },
       collapsed: true,
       items: [
+        'developer/api-keys',
         {
           type: 'category',
           label: 'DevTools',

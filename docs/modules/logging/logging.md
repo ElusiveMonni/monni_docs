@@ -13,8 +13,6 @@ It boasts over 70 events that can be logged and configured!
 
 :::note
 Looking for help setting up some logging? See our Tutorial with full details: **[Building Your Logging System!](/guides/logging-guide)**.
-
-Please note this guide is being rewritten and is outdated.
 :::
 
 ### Log Policy & Default Channel
@@ -35,6 +33,14 @@ Logs are broken into log events. Each event is one specific log, like `message d
 :::info
 Logging supports [linked channels](/general-settings/linked-channels), which let you set the channel to another Discord server or a special channel like a thread.
 :::
+
+### Monni problems
+***
+The **Monni problems** category logs things Monni couldn't do, and what to change so it can.
+- **Missing permission** | Monni is missing a permission, or its role is too low. Sent at most once an hour for each problem.
+- **Automation failed** | An automation ran, but one of its actions failed.
+- **Moderation failed** | Monni couldn't carry out a moderation action, like one shared from a connected server, or the end of a timed ban, mute or warn.
+- **Buttons expiring** | Each server keeps buttons working on up to 2,500 messages, or 25,000 with premium. When there are more, the least used ones stop working 7 days later, and this log lists them. It's off by default.
 
 ### Log Specific Settings
 ***

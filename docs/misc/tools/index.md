@@ -1,5 +1,6 @@
 ---
-title: Tools
+title: Free Discord tools
+sidebar_label: Tools
 description: "Free tools for Discord from Monni: a colored text generator, a timestamp generator and a message builder."
 sidebar_position: 1
 ---

@@ -1,5 +1,6 @@
 ---
-title: Inventory
+title: Points inventory command
+sidebar_label: Inventory
 description: "See the items you or another member own in your server's point systems."
 ---
 # Inventory

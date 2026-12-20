@@ -1,5 +1,6 @@
 ---
-title: Balance
+title: Points balance command
+sidebar_label: Balance
 description: "Check how many points you or another member have in each of your server's point systems."
 ---
 # Balance

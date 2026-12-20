@@ -1,5 +1,6 @@
 ---
-title: Remove-case
+title: "/mod remove_case command"
+sidebar_label: Remove Case
 description: "Delete a moderation case by its ID with /mod remove_case, for example a warn given by mistake."
 ---
 # Mod | Remove Case
@@ -16,6 +17,6 @@ Removes a moderation case using a case ID as input.
 ---
 ## REQUIRE 2FA
 
-If activated, your Moderators will need to use Two Factor Authentication every 2 hours to use the command.
+If turned on, moderators need to confirm with [Monni 2FA](/modules/moderation#setting-up-2fa) every 2 hours to use the command.
 
 Not recommended for smaller servers. But very helpful for large servers that are vulnerable to Moderator accounts being hacked.

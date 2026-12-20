@@ -1,5 +1,6 @@
 ---
-title: link
+title: Link command
+sidebar_label: Link
 description: "Link a thread, forum post or other channel to Monni with @Monni link, so you can pick it in the dashboard for logs and messages."
 ---
 # Link command

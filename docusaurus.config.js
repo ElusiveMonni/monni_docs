@@ -123,7 +123,7 @@ const config = {
 
               {
                 label: 'Discord',
-                href: 'https://discord.com/invite/kEKuDRE3Jv',
+                href: 'https://discord.gg/E8nYdQfqA3',
               },
               {
                 label: 'Reddit',

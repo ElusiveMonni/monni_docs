@@ -1,5 +1,6 @@
 ---
-title: Verified Account
+title: "/verified_account command"
+sidebar_label: Verified Account
 description: "See which Roblox or Minecraft account a member verified with, using /verified_account or by right clicking them."
 ---
 # Verified account

@@ -23,7 +23,7 @@ The default language is English and its the language used in the case some part 
 
 
 :::danger
-Translations are provided by our community. We aren't responsible for potentially incorrect or offensive translations. If you come across wrong or offensive translations please report it at our [support server](https://discord.com/invite/kEKuDRE3Jv).
+Translations are provided by our community. We aren't responsible for potentially incorrect or offensive translations. If you come across wrong or offensive translations please report it at our [support server](https://discord.gg/E8nYdQfqA3).
 :::
 
 ## Contributing

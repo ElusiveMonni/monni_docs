@@ -1,5 +1,6 @@
 ---
-title: Help
+title: "/help command"
+sidebar_label: Help
 description: "Get links to the Monni dashboard, these docs and our support server with the /help command."
 ---
 # Help Command

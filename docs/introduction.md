@@ -37,7 +37,7 @@ Notes are displayed like this
 Tips and info are displayed like this.
 :::
 :::warning
-Premium features and limitations are displayed like this.
+[Premium](/premium) features and limitations are displayed like this.
 :::
 :::danger
 Sensitive actions and known issues are displayed like this.

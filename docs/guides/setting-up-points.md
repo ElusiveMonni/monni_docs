@@ -13,14 +13,14 @@ We'll go over milestones, which cause things to happen when members reach a cert
 
 Lastly we'll show you how to build some useful common systems. So grab a coffee and relax, you're in good fins. 
 
-# What are "Point Systems?"
+## What are "Point Systems?"
 Our point systems are essentially a currency. Each system is tied to its own currency, which you can name and add an emoji to. This name then shows up in commands you add to the system, so you know what system the command is for. 
 
 As these are the basis for everything in our economy, you'll want to make one. You can do this by pressing "Add Systems". You can also change the style of the UI to your taste with the button next to it. In the example below we have OOF coins (A purchasing currency) and RANK rates (To keep track of when promotions happen) in one of my personal servers. Two useful ways to use points.
 
 ![Point systems page in the Monni dashboard with the Add systems button highlighted](images/economy-guide/create_system.png)
 
-## Creating Commands
+### Creating Commands
 Commands directly tie in with your point systems, and there are a few different types, but first we'll want to create some. Head over to the Commands section and we'll have a look at what we can do with commands. 
 
 ![Points page with the Commands tab highlighted, listing two commands](images/economy-guide/commands-select.png)
@@ -34,7 +34,7 @@ In our command we have the name, which shows up in Discord. We also have the per
 You'll also see the "Embed style". You can choose from our embed types, or make your own.
 
 Below this we have the "Systems" setting. This is the most important as this dictates what currency the command will effect. You can make it give multiple currencies at the same time, if you're crazy like that. Now, let's go over the types of commands. 
-### Command Types
+#### Command Types
 The main command types you'll want are "Edit" and "Balance", but we'll cover them all.
 
 **EDIT**
@@ -62,7 +62,7 @@ Lets you edit how many Items somebody has, works like the currency edit command.
 Shows a general economic history of the member.
 
 Now let's talk about Items.
-## What are Items? 
+### What are Items? 
 Items are a tradable asset which when obtained can trigger an action of your choosing. They can be bought, given, or earned through Milestones. (We'll go over milestones soon.)
 
 As for the "actions", these allow you to do things such as add/remove points, roles, or if you like  ban somebody, lol. These are generally self explanatory so you can mess around with them. Let's create our first Item by navigating to the "Items" section and creating an Item like we did a command. 
@@ -90,16 +90,16 @@ Works like price, but the currency or items won't be used during the purchase.
 Here you can do general actions for what happens when the shop item is purchased. You can also allow an item to be given, so try adding the item you made before!
 
 Now that we've gone over the base structure for a point system, let's discuss milestones and sources. 
-## What are milestones?
+### What are milestones?
 Milestones are tools you can use to cause actions when a member reaches a certain amount of points. It comes with two different types of actions. Regular actions, which trigger when the member reaches the point amount, and reverse actions, which trigger when a member goes under the amount of points. You can access these from the milestones sections in the economy navbar. 
 
 ![Points page with the Milestones tab highlighted](images/economy-guide/create_milestone.png)
-## What are sources? 
+### What are sources? 
 Sources allow your members to passively earn points. You can choose from a few options, such as messages sent or time spent in a VC. You can access it from the economy navbar, it's directly to the right of Milestones.
 
-# Types Of Systems
+## Types Of Systems
 Now that you know how to create an economy with Monni, we'll cover a few basic types of systems you can create with Monni. Of course, you can really make anything you want! 
-## Regular Tradable Currency
+### Regular Tradable Currency
 Usually used to keep track of services you offer for other currencies outside Monni. Though this is a great foundation system for anything. First we create a system:
 
 ![Create a new system window with fields for the system name, alias and emoji](images/economy-guide/regular-currency.png)
@@ -115,7 +115,7 @@ Now name them and keep the permissions as administrator. You can customise the e
 ![Commands tab listing an edit, balance and history command](images/economy-guide/command-list.png)
 
 Now give your commands a try in your Discord server! You now have the foundation to build any system on. 
-## Milestone Role Gain 
+### Milestone Role Gain 
 One useful type of system is to automatically give roles to people as they earn points. You can then distribute those points for things like event participation or chat activity. You'll need a currency system made to create this, which you can create by following the Regular Tradable Currency guide.
 
 **First** create some roles. For this we'll just create three roles, but you can make more if you like.
@@ -128,7 +128,7 @@ One useful type of system is to automatically give roles to people as they earn 
 Now, inside your first item, create an action and select "Give role" and select one. Then, create a reverse action and select "Remove role" and select the same role. Repeat this for the other items and just change the role to the one you'd like. 
 
 Now try giving yourself some points with an edit command and watch Monni role you! You can remove points and they'll automatically be taken if you fall under the amount. 
-## Buyable Roles
+### Buyable Roles
 Let members buy roles from your store. Great way to let members earn cosmetic roles or earn access to different places. You'll need a currency system made to create this, which you can create by following the Regular Tradable Currency guide.
 
 **First** we create a shop in the shops menu. I just called mine the "Role Store".
@@ -140,6 +140,6 @@ Let members buy roles from your store. Great way to let members earn cosmetic ro
 ![Shop product editor for a product called Buy Red that costs points and gives a role](images/economy-guide/buy-roles.png)
 
 Now all you have to do is repeat this step for any roles you'd like to sell. 
-# Conclusion
+## Conclusion
 You have all the knowledge required to develop your own economy with Monni :). 
 Don't forget to join the [community server](https://discord.gg/E8nYdQfqA3) for help with issues, and also as a place to hang out!
