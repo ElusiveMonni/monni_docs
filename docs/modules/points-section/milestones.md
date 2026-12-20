@@ -15,23 +15,14 @@ Milestones can be created in the `Milestones` section of the `Points` module by 
 
 <img src={require('../assets/points-milestones.webp').default} alt="A milestone called Regular that gives the Helper role at 1000 coins, with optional reverse actions" width="550" />
 
-- **System** - Each milestone can only have one system, when a member's balance for the system updates, it will check whether or not the member has fulfilled the milestone.
-- **Requirement** - The value of the balance required to trigger the milestone.
+- **System** - Each milestone has one system. When a member's balance in it changes, Monni checks whether they reached the milestone.
+- **Requirement** - The value of the balance required to trigger the milestone, from -1000000 to 1000000. If a balance jumps past several milestones at once, each of them runs.
+- **Reward each member only once** - The actions only run the first time a member reaches the milestone, and the reverse actions never run. Without it, the actions run every time they climb back above it, so points or items could be farmed by sending points away and back.
 - **Actions and Reverse Actions** - What occurs when the milestone is triggered. When the balance goes below the required value for the milestone, the reverse actions specified will occur.
 
 ### Actions
 ---
-Multiple actions can occur for a single milestone. The current actions available are:
-
-- **Give Role** - Adds a specified role to the buyer.
-- **Remove Role** - Removes a specified role from the buyer.
-- **Send Message** - Sends a custom message in a specified channel.
-- **Give Item** - Gives a specified amount of an item.
-- **Remove Item** - Removes a specified amount of an item.
-- **Give Points** - Adds a specific amount of points in a system to the buyer.
-- **Remove Points** - Removes a specific amount of points in a system from the buyer.
-- **Ban** - Bans the person who bought it.
-- **Kick** - Kicks the person who bought it.
+Milestones can use [any automation action](/modules/automations/actions-and-conditions#all-actions) except **Navigate to message slot**, **Paginate**, **Select item from list** and **Use selected item**. Members who have left the server are skipped. To react to milestones elsewhere, use the [Member reaches a milestone](/modules/automations/triggers/points_milestone_reached) trigger.
 
 ### Limits
 ---

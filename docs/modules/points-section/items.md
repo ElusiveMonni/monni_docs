@@ -21,17 +21,9 @@ Currently there is only one type, `consumable`, which means it can be used by se
 
 ### Actions
 ---
-The current available actions are:
+When a member uses the item, one is taken from their inventory and its actions run. Items can use [any automation action](/modules/automations/actions-and-conditions#all-actions) except **Navigate to message slot**. If none of the actions could be done, the item isn't used up.
 
-- **Give Role** - Adds a specified role to the buyer.
-- **Remove Role** - Removes a specified role from the buyer.
-- **Send Message** - Sends a custom message in a specified channel.
-- **Give Item** - Gives a specified amount of an item.
-- **Remove Item** - Removes a specified amount of an item.
-- **Give Points** - Adds a specific amount of points in a system to the buyer.
-- **Remove Points** - Removes a specific amount of points in a system from the buyer.
-- **Ban** - Bans the person who bought it.
-- **Kick** - Kicks the person who bought it.
+**Item detail message** | The message shown when a member views the item. If you don't set one, the default message is used.
 
 ### Limits
 ---
