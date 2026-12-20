@@ -23,7 +23,7 @@ The default permission decides what members can use a specific command. If `Ever
 ---
 All commands come with a few premade styles, but further customization can be done by selecting "preview and edit". Depending on the type of command, there may be multiple versions based on the arguments being used, which can all be edited individually.
 
-The embed editor uses [LiquidJS](https://liquidjs.com/) for logic to display information specific to the system and member using the command. These variables can be found under the `Context` section of the embed editor.
+The embed editor uses [Liquid templates](/modules/automations/variables-and-templates) for logic to display information specific to the system and member using the command. These variables can be found under the `Context` section of the embed editor.
 
 ### Command types and specific settings
 ---
@@ -42,4 +42,4 @@ Each command has a type which decides how it will function, these commands and t
 ---
 To prevent Discord servers from overusing Monni's resources, there are restrictions to the number of commands which can exist in a single server.
 
-This limit is 10 commands for a normal server. Limits can be increased indefinitely through our premium subscription.
+A server can have **10** commands, or **20** with premium. Premium servers can buy more commands from the dashboard, in packs of 5, up to 100 commands in total.

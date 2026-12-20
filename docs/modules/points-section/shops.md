@@ -41,4 +41,4 @@ The current available actions are:
 ---
 To prevent Discord servers from overusing Monni's resources, there are restrictions to the number of shops which can exist in a single server.
 
-This limit is 3 shops for a normal server. Limits can be increased indefinitely through our premium subscription.
+A server can have **3** shops, or **10** with premium. Premium servers can buy more shops from the dashboard, in packs of 5.

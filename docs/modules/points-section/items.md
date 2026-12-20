@@ -37,4 +37,4 @@ The current available actions are:
 ---
 To prevent Discord servers from overusing Monni's resources, there are restrictions to the number of items which can exist in a single server.
 
-This limit is 20 items for a normal server. Limits can be increased indefinitely through our premium subscription.
+A server can have **20** items, or **40** with premium. Premium servers can buy more items from the dashboard, in packs of 10.

@@ -38,4 +38,4 @@ Each source has a name, attached system, and type, with further customization ba
 ---
 To prevent Discord servers from overusing Monni's resources, there are restrictions to the number of sources which can exist in a single server.
 
-This limit is 5 sources for a normal server. Limits can be increased indefinitely through our premium subscription.
+A server can have **5** sources, or **10** with premium. Premium servers can buy more sources from the dashboard, in packs of 5.
