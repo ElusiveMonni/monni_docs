@@ -1,0 +1,1 @@
+{"parameters":[{"name":"shop_id","in":"path","required":true,"schema":{"type":"string","title":"Shop Id"}},{"name":"product_id","in":"path","required":true,"schema":{"type":"string","title":"Product Id"}}]}

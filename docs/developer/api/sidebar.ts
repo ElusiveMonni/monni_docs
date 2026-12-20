@@ -30,6 +30,12 @@ const sidebar: SidebarsConfig = {
         },
         {
           type: "doc",
+          id: "developer/api/get-leaderboard-v-1-points-system-get",
+          label: "Get Leaderboard",
+          className: "api-method get",
+        },
+        {
+          type: "doc",
           id: "developer/api/bulk-change-points-v-1-points-system-post",
           label: "Bulk Change Points",
           className: "api-method post",
@@ -99,6 +105,60 @@ const sidebar: SidebarsConfig = {
           id: "developer/api/identity-by-external-v-1-identity-provider-by-external-external-id-get",
           label: "Identity By External",
           className: "api-method get",
+        },
+      ],
+    },
+    {
+      type: "category",
+      label: "items",
+      items: [
+        {
+          type: "doc",
+          id: "developer/api/list-items-v-1-items-get",
+          label: "List Items",
+          className: "api-method get",
+        },
+        {
+          type: "doc",
+          id: "developer/api/get-inventory-v-1-items-user-id-get",
+          label: "Get Inventory",
+          className: "api-method get",
+        },
+        {
+          type: "doc",
+          id: "developer/api/change-items-v-1-items-user-id-item-id-patch",
+          label: "Change Items",
+          className: "api-method patch",
+        },
+        {
+          type: "doc",
+          id: "developer/api/use-item-v-1-items-user-id-item-id-use-post",
+          label: "Use Item",
+          className: "api-method post",
+        },
+      ],
+    },
+    {
+      type: "category",
+      label: "shops",
+      items: [
+        {
+          type: "doc",
+          id: "developer/api/list-shops-v-1-shops-get",
+          label: "List Shops",
+          className: "api-method get",
+        },
+        {
+          type: "doc",
+          id: "developer/api/list-purchases-v-1-shops-shop-id-purchases-get",
+          label: "List Purchases",
+          className: "api-method get",
+        },
+        {
+          type: "doc",
+          id: "developer/api/buy-product-v-1-shops-shop-id-products-product-id-buy-post",
+          label: "Buy Product",
+          className: "api-method post",
         },
       ],
     },
