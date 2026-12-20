@@ -13,7 +13,7 @@ Members with **Administrator**, **Manage Messages** or **Moderate Members** perm
 
 ### Detection
 ***
-Monni currently has one way to detect bots.
+Monni has two ways to detect bots: Multi Channel Messaging and Honeypot Channels.
 
 ![Anti Bot detection settings with Multi Channel Messaging turned on](assets/antibot-detection.png)
 
@@ -23,7 +23,7 @@ When enabled, Monni will detect members that send messages to many different cha
 
 - A member is caught when they post in **5 different channels within a minute**.
 - This drops to **4 channels** if they are posting the same message in each channel, or if your server only has a few channels they can post in.
-- Once a member has been caught, Monni watches them more closely for the next few hours.
+- Once a member has a strike, Monni is stricter until it expires, 1 hour after their last strike. During that time, posting in **3 channels within 5 minutes** or sending **5 messages in one channel within 30 seconds** is enough.
 
 #### Honeypot Channels
 ***
@@ -33,10 +33,11 @@ A honeypot is a channel that nobody should ever post in. Bots post everywhere th
 
 - The message is always deleted.
 - The member gets a notice in the channel telling them what they did, and gets a [strike](#warnings--strikes).
+- Posting in a honeypot again within a minute doesn't add another strike, so a bot spamming the channel gets one strike and one report.
 
 
 :::warning
-Make sure your members know not to post in your honeypot channels! A good way to do this is to name the channel something like **#do-not-post** and explain it in the channel's messages..
+Make sure your members know not to post in your honeypot channels! A good way to do this is to name the channel something like **#do-not-post** and explain it in the channel's messages.
 :::
 
 ### Warnings & Strikes
