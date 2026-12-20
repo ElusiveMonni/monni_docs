@@ -1,5 +1,6 @@
 ---
-title: Warn
+title: "/mod warn command"
+sidebar_label: Warn
 description: "Warn a member with /mod warn. Each warn can expire on its own, and the message it was about is saved in the case."
 ---
 # Mod | Warn Command
@@ -27,6 +28,6 @@ Default reasons, durations and other settings for this command can be changed in
 ---
 ## REQUIRE 2FA
 
-If activated, your Moderators will need to use Two Factor Authentication every 2 hours to use the command.
+If turned on, moderators need to confirm with [Monni 2FA](/modules/moderation#setting-up-2fa) every 2 hours to use the command.
 
 Not recommended for smaller servers. But very helpful for large servers that are vulnerable to Moderator accounts being hacked.

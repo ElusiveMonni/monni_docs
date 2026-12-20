@@ -4,10 +4,6 @@ description: "Set members' nicknames to their Roblox or Minecraft name automatic
 sidebar_position: 7
 ---
 
-:::warning
-This guide is outdated.
-:::
-
 ##### Our guide for more in depth use of verification!
 ---
 
@@ -42,7 +38,14 @@ Some examples of correct and incorrect variables are:
 ---
 - `member.name` - Unique name of the Discord member
 - `member.display_name` - Non-unique username of the Discord member
-- `roblox.name` - Connected Roblox account name, only available when Roblox is used for verification
+- `account.name` - The account name on whichever platform names the member
+- `roblox.name` and `minecraft.name` - The account name on that platform, if the member linked one
+
+### Things to know
+---
+- Nicknames are cut to 32 characters.
+- Monni can't change the server owner's nickname, or the nickname of anyone whose highest role is above Monni's.
+- Members verified only with a captcha or a [passport](/modules/verification#passporting) have no linked account, so a template that uses account variables isn't applied to them.
 
 ### Curly brackets in the nickname
 ---

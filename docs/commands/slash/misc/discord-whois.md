@@ -1,5 +1,6 @@
 ---
-title: Discord whois
+title: "/discord whois command"
+sidebar_label: Discord whois
 description: "Look up a member with /discord whois: when their account was made, when they joined, their roles, Monni badges and invite used."
 ---
 # Discord whois

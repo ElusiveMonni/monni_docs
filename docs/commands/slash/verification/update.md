@@ -1,5 +1,6 @@
 ---
-title: Update
+title: "/update command"
+sidebar_label: Update
 description: "Update a member's nickname to match your verification nickname settings, with /update or by right clicking them."
 ---
 # Update Command

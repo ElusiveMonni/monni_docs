@@ -7,11 +7,15 @@ Mass actions refers to a special type of action called **for each member**. It l
 ![For each member action with a limit of 500 members, filters and the actions to run](assets/for-each-member.png)
 
 :::danger
-Leaving conditionals empty means it will apply to everyone.
+Leaving the filters empty means it will apply to everyone.
 :::
 
 ## Limits
-**For each member action**, it is limited to affect 500 members and 10000 with premium.
+**For each member** runs for up to 500 members, or 10,000 with premium. You can set a lower limit in the action itself.
+
+Monni works through about one member per second, to stay within Discord's limits. A run over 500 members takes around 8 minutes. If the automation is on a timer or schedule and the last run is still going, the next one is skipped.
+
+When it finishes, `{{vars.foreach.ran}}` holds how many members it ran for and `{{vars.foreach.failed}}` how many failed, so you can send a summary afterwards.
 
 :::info
 Due to an abuse risk, by default limits are strict. If you have a use case where the limits are too low, please get [in touch](https://monni.fyi/support) and we can increase them.

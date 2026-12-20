@@ -17,28 +17,36 @@ Shops can be created by pressing "Add shops" in the `Shops` section of the `Poin
 
 ### Customization
 ---
-Customization of a shop is mainly done by adding products. Each product has a name, and description, which appear in the message sent by Monni when using the shop command. Each item also has a price, can have a prerequisite, and performs an action.
+Customization of a shop is mainly done by adding products. Each product has a name, and description, which appear in the message sent by Monni when using the shop command. Each product also has a price, can have requirements, and performs actions.
 
-- **Price** - How many points will be removed from a member when purchasing the item. This amount must be positive, and the item can only be purchased if the buyer's balance is positive and greater than the price. If multiple point systems can be selected then the buyer's balance must be greater than the price specified in each system individually.
-- **Prerequisite** - Prerequisites can either be items, points, or roles. A prerequisite is not lost when something is purchased. Instead, members will be unable to purchase the product unless they have all prerequisites fulfilled.
-- **Actions** - Actions are what occur when a product is purchased. Multiple actions can be added to a single product.
+- **Price** - What the member pays. A price is points from a system or items from their inventory, from 1 to 100000. A product can have several prices, and the member pays all of them, so they need enough of each.
+- **Requirements** - Add conditions in the **If** section of the product's actions, like having a role or enough points. Members who don't meet them can't buy the product. Requirements aren't taken away when they buy.
+- **Actions** - What happens when a member buys the product. If none of the rewards could be given, the member gets their payment back.
+- **Product detail message** - The message shown when a member views the product. If you don't set one, the shop command's design is used.
 
 ### Actions
 ---
-The current available actions are:
+Products can use [any automation action](/modules/automations/actions-and-conditions#all-actions), like giving roles, points or items, sending messages or checking conditions. To react to purchases elsewhere, use the [Member buys from a shop](/modules/automations/triggers/shop_purchase) trigger.
 
-- **Give Role** - Adds a specified role to the buyer.
-- **Remove Role** - Removes a specified role from the buyer.
-- **Send Message** - Sends a custom message in a specified channel.
-- **Give Item** - Gives a specified amount of an item.
-- **Remove Item** - Removes a specified amount of an item.
-- **Give Points** - Adds a specific amount of points in a system to the buyer.
-- **Remove Points** - Removes a specific amount of points in a system from the buyer.
-- **Ban** - Bans the person who bought it.
-- **Kick** - Kicks the person who bought it.
+### Limited products
+---
+- **Limited stock** | Sell a set number. Each purchase takes one, and the product shows as sold out when none are left. Every server can use this.
+
+These need premium:
+- **On sale from** and **On sale until** | The product can only be bought between these times. Before the sale starts, the shop shows when it begins. After it ends, the product is hidden from the shop.
+- **Restock** | Every day, week or month, the stock is set back to the amount you pick. The first restock happens one period after you turn it on. It needs **Limited stock**.
+- **Most each member can buy** | How many times each member can buy the product. Refunded purchases don't count.
+
+If premium ends, these limits keep working, and you can still remove them.
+
+### Posting a shop in a channel
+---
+Press **Post** next to **Shop message** to post the shop in a channel. Members pick a product from the message to buy it. The message stays up to date as stock and prices change, and posting the same shop in the same channel again updates the message that's already there. Save your changes before posting, so the message shows them.
+
+Press **Edit** to change how the message looks in the [message builder](/misc/tools/message-builder).
 
 ### Limits
 ---
 To prevent Discord servers from overusing Monni's resources, there are restrictions to the number of shops which can exist in a single server.
 
-This limit is 3 shops for a normal server. Limits can be increased indefinitely through our premium subscription.
+A server can have **3** shops, or **10** with premium. Premium servers can buy more shops from the dashboard, in packs of 5.

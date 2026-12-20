@@ -1,0 +1,1 @@
+{"title":"Body","body":{"required":true,"content":{"application/json":{"schema":{"properties":{"user_id":{"type":"integer","title":"User Id","description":"The member to buy for. A string or a number."}},"type":"object","required":["user_id"],"title":"BuyRequest"}}}}}

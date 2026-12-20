@@ -1,5 +1,6 @@
 ---
-title: Kick
+title: "/mod kick command"
+sidebar_label: Kick
 description: "Kick a member from your server with /mod kick. They can rejoin with a new invite. The kick is saved as a case."
 ---
 # Mod | Kick Command
@@ -21,6 +22,6 @@ Default reasons, durations and other settings for this command can be changed in
 ---
 ## REQUIRE 2FA
 
-If activated, your Moderators will need to use Two Factor Authentication every 2 hours to use the command.
+If turned on, moderators need to confirm with [Monni 2FA](/modules/moderation#setting-up-2fa) every 2 hours to use the command.
 
 Not recommended for smaller servers. But very helpful for large servers that are vulnerable to Moderator accounts being hacked.

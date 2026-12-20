@@ -18,6 +18,7 @@ import apiSidebar from './docs/developer/api/sidebar.ts';
 const sidebars = {
   // By default, Docusaurus generates a sidebar from the docs folder structure
   docs: ["introduction",
+    "premium",
 
     {
       type: 'category',
@@ -275,13 +276,34 @@ const sidebars = {
               label: 'Triggers',
               collapsed: true,
               items: [
-                'modules/automations/triggers/cron',
-                'modules/automations/triggers/manual',
+                'modules/automations/triggers/message_sent',
+                'modules/automations/triggers/message_edited',
+                'modules/automations/triggers/message_deleted',
+                'modules/automations/triggers/reaction_added',
+                'modules/automations/triggers/reaction_removed',
                 'modules/automations/triggers/member_joined',
                 'modules/automations/triggers/member_left',
+                'modules/automations/triggers/member_invited_member',
                 'modules/automations/triggers/member_verified',
-                'modules/automations/triggers/message_sent',
+                'modules/automations/triggers/verification_removed',
+                'modules/automations/triggers/role_added',
+                'modules/automations/triggers/role_removed',
+                'modules/automations/triggers/member_boosted',
+                'modules/automations/triggers/boost_ended',
+                'modules/automations/triggers/voice_joined',
+                'modules/automations/triggers/voice_left',
+                'modules/automations/triggers/voice_moved',
+                'modules/automations/triggers/points_changed',
+                'modules/automations/triggers/points_transferred',
+                'modules/automations/triggers/points_milestone_reached',
+                'modules/automations/triggers/item_received',
+                'modules/automations/triggers/item_removed',
+                'modules/automations/triggers/shop_purchase',
+                'modules/automations/triggers/item_out_of_stock',
                 'modules/automations/triggers/timer',
+                'modules/automations/triggers/cron',
+                'modules/automations/triggers/manual',
+                'modules/automations/triggers/automation_failed',
               ]
             },
             {
@@ -407,6 +429,7 @@ const sidebars = {
       },
       collapsed: true,
       items: [
+        'developer/api-keys',
         {
           type: 'category',
           label: 'DevTools',

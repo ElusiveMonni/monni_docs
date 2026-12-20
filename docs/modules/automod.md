@@ -22,7 +22,7 @@ These settings apply to every rule.
 - **Auto Moderation Enabled** | Turn this off to stop every rule at once.
 - **Skip Administrators** | Members with the Administrator permission are ignored. Turn this off to test a rule on yourself.
 - **Skip Bots** | Other bots are ignored.
-- **Never Moderate These Channels** | Channels where Auto Mod does nothing.
+- **Never Moderate These Channels** | Channels where Auto Mod does nothing. Picking a channel also covers its threads and forum posts. Picking a category covers every channel in it.
 - **Never Moderate These Roles** | Members with these roles are ignored by every rule.
 
 ### Checks
@@ -53,13 +53,17 @@ Most checks are set as an amount within a number of seconds, like **6 messages w
 ***
 The Words check lets you block words from being used in your server.
 
-- **On a Match** | Choose to **delete** the message, **censor** the word and keep the rest of the message, or **leave** the message and only run the rule's actions.
+- **On a Match** | Choose to **delete** the message, **censor**, which deletes the message and posts it again with the word starred out, under the member's name and picture, or **leave** the message and only run the rule's actions. Monni needs the **Manage Webhooks** permission in the channel to repost. Without it, the message is only deleted.
 - **Strictness** | How hard Monni looks for the word.
 	- **LENIENT** only matches the word exactly as written.
 	- **STANDARD** also catches common workarounds, like numbers used in place of letters.
 	- **STRICT** also catches the word inside other words and with repeated letters. This catches more, but may give more false positives.
 - **Blocked Words** | The words Monni looks for.
 - **Never Blocked** | Words that are always allowed, even if they match a blocked word. Useful for names that collide with the filter.
+
+### Edited messages
+***
+When a member edits a message, Monni checks it again with **Words**, **Capitalisation**, **Zalgo** and **Links**. The other checks count messages over time, and an edit doesn't send anything new, so they skip edits.
 
 ### Rules
 ***
@@ -73,7 +77,7 @@ How strict the rule is. For most checks this is an amount and a number of second
 
 #### Scope
 ***
-Where the rule applies. A rule can apply everywhere except some channels, or only in the channels you pick. You can also choose roles the rule should never apply to.
+Where the rule applies. A rule can apply everywhere except some channels, or only in the channels you pick. You can also choose roles the rule should never apply to. Picking a channel also covers its threads and forum posts. Picking a category covers every channel in it.
 
 ![The Scope tab of a rule applied everywhere except staff-chat](assets/automod-rule-scope.png)
 
@@ -120,5 +124,7 @@ Each check also has its own **Preset** button, which lets you pick how sensitive
 ***
 
 - **Punishments given by Auto Mod are saved as cases in the [*Moderation Module*](/modules/moderation).**
+
+- **Auto Mod doesn't check Monni's own messages, messages sent by webhooks, or Discord's own messages like join and boost notices.**
 
 - **To stop bots and hacked accounts posting across your whole server, see the [*Anti Bot Module*](/modules/anti-bot).**

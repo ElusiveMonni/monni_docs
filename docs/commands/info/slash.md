@@ -1,5 +1,6 @@
 ---
-title: Slash
+title: Slash commands
+sidebar_label: Slash
 description: "Slash commands are typed with / in Discord. How Monni uses them and where to see what each command does before you run it."
 ---
 # Slash Commands

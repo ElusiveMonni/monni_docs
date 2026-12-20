@@ -1,5 +1,6 @@
 ---
-title: Monni Guides
+title: Help Monni grow
+sidebar_label: Monni Guides
 description: "How you can help Monni grow, from translating the bot to reporting bugs and sharing it with friends."
 sidebar_position: 0
 ---

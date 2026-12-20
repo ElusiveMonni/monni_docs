@@ -1,5 +1,6 @@
 ---
-title: Ephemeral
+title: Ephemeral commands
+sidebar_label: Ephemeral
 description: "Ephemeral replies can only be seen by the person who used the command. Which Monni commands answer privately and why."
 ---
 # Ephemeral commands

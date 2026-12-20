@@ -1,8 +1,8 @@
 ---
-title: Member verified
+title: Member verified trigger
 description: "Run an automation when a member finishes verifying, for example to welcome them using their Roblox or Minecraft name."
 ---
-# Member verified
+# Member verified trigger
 
 The member verified trigger runs when a member finishes verification with the [Verification module](/modules/verification). It runs once, when they become verified, even if they link more than one account.
 

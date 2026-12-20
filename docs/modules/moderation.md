@@ -52,11 +52,22 @@ Each command can be configured separately under **Commands**.
 - **Default Duration** | How long the punishment lasts when a moderator doesn't give a duration. With no default, bans and mutes last until they are removed.
 - **When Already Punished** | What happens if the member is already banned, muted or timed out. Monni can ask the moderator to confirm, always replace the old punishment, or refuse. Replacing a punishment loses whatever time was left on the old one.
 - **Require a Reason** | The command is refused if no reason is given.
-- **Require 2FA** | Moderators need to confirm with Two-Factor Authentication every 2 hours to use the command. Not recommended for smaller servers, but very helpful for large servers that are vulnerable to Moderator accounts being hacked.
+- **Require 2FA** | Moderators need to confirm with [Monni 2FA](#setting-up-2fa) every 2 hours to use the command. Not recommended for smaller servers, but very helpful for large servers that are vulnerable to Moderator accounts being hacked.
 - **DM the Member** | Sends the member a direct message about the punishment. This only works if **Send DM on punishment** is turned on under [Privacy](#privacy).
 - **When This Command Is Used** | Actions that run after the punishment is given, such as giving a role or sending a message. These work the same way as [**Automation**](/modules/automations/) actions.
 
 Reasons support variables like `{{member.name}}` and `{{moderator.name}}`. The available variables are shown when editing a reason.
+
+#### Setting up 2FA
+***
+Monni's 2FA is separate from Discord's own 2FA. When a command requires it, each moderator sets it up once:
+
+1. Open [Security](https://monni.fyi/settings/security) in your Monni settings and press **Enable 2FA**. A moderator who hasn't set it up can also do it from the prompt Monni shows when they use the command.
+2. Scan the QR code with an authenticator app, like Google Authenticator or Authy, or type in the code shown under it.
+3. Enter the 6-digit code from the app to confirm.
+4. Save the backup code. It's shown once, and it's the only way back in if you lose your authenticator.
+
+After that, Monni asks for a code from the app when a moderator uses a command that requires 2FA. One code covers every such command, in every server, for 2 hours. After 5 wrong codes, Monni waits 15 minutes before accepting another.
 
 #### Mute Type
 ***

@@ -1,5 +1,6 @@
 ---
-title: Permissions
+title: Permissions Monni needs
+sidebar_label: Permissions
 description: "Every Discord permission Monni asks for, what it is used for and what stops working if you leave it out."
 sidebar_position: 3
 ---
@@ -8,10 +9,6 @@ Permissions and why we need them
 ---
 
 Monni is an extensive discord bot with a lot of features. With these features comes the need for multiple different permissions. After reading this article you will have a better understanding of what permissions we request and what they are used for.
-
-:::warning
-We don't regularly update this page. If you have questions about permissions please join our [support server](https://monni.fyi/support/) and ask.
-:::
 
 ### Terminology
 ---
@@ -36,6 +33,8 @@ Importance is an indicator of how important permissions are for the integrity of
 |Permission|Reason|features|Importance|
 |---|---|---|---|
 |Manage server|Management and editing of server|actions|Essential|
+|View channels|Seeing channels and their messages|all features|Essential|
+|Manage channels|Setting up the mute role in each channel|moderation|Important|
 |Manage roles|Management and editing of roles|Verification, actions|Essential|
 |Kick members|Kicking members|moderation, actions|Important|
 |Ban members|Banning members|moderation, actions|Important|
@@ -50,11 +49,13 @@ Importance is an indicator of how important permissions are for the integrity of
 |Create public threads|Create public threads|…|Optional|
 |Create private threads|Create private threads|…|Optional|
 |Manage messages|Delete messages|moderation|Important|
+|Read message history|Reading earlier messages|moderation, logging|Important|
 |Manage threads|Delete, create, edit threads|…|Optional|
 |Embed links|Links in embeds|verification, logging|Visual|
 |Attach files|Send files|logging|Important|
 |Mention @everyone|Mention everyone, here and roles|Message templates|Optional|
 |Add reactions|React to messages|…|Important|
+|Send polls|Posting polls|actions|Optional|
 |Use external emoji|Gives access to external emojis|…|Visual|
 |Use external sticker|Gives access to external stickers|…|Visual|
 |Mute members|Voice channel muting access|moderation|Important|

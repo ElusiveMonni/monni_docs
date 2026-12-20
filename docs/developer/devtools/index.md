@@ -20,7 +20,7 @@ DevTools are only recommended for **advanced users**, and we take no responsibil
 
 ### Usage
 ---
-DevTools work through a text-based command interface. There is no support for slash commands; you need to ping Monni to use them.
+DevTools work through a text-based command interface. There is no support for slash commands, so you need to ping Monni to use them.
 
 The proper order in the message is as follows: `<@911945727402471455> <devtools> <group> <subcommand/subgroup> (arguments)`
 - Angle Brackets `<>` are not part of the message itself and anything included in them is **required** to run the command.

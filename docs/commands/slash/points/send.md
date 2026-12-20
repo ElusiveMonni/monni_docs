@@ -1,5 +1,6 @@
 ---
-title: Send
+title: Points send command
+sidebar_label: Send
 description: "Let members send points to each other, like paying a friend or trading."
 ---
 # Send
